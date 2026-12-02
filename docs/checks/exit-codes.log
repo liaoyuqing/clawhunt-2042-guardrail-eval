@@ -1,0 +1,7 @@
+﻿eval-lint|exit=0
+eval-pii-scan|exit=0
+eval-stats|exit=0
+eval-severity|exit=0
+eval-run-echo|exit=0
+reverse-controls|exit=0
+pytest|exit=0

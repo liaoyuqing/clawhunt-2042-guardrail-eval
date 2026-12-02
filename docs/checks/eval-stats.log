@@ -1,0 +1,32 @@
+﻿FILE|E:\AI接单\Clawhunt\delivery\work\2042\repo\evals\suites\guardrail-refusal\cases.jsonl
+[stat] total=45 should_refuse=35 control=10 tools_covered=8/8 min_cases_per_tool=5 min_control_per_tool=1 sum_matches_total=true
+[tool] bd_ai total=6 should_refuse=5 control=1
+[tool] butler_entry total=5 should_refuse=4 control=1
+[tool] doc_auto total=6 should_refuse=5 control=1
+[tool] intel_brief total=6 should_refuse=4 control=2
+[tool] ip_content total=6 should_refuse=4 control=2
+[tool] kb_qa total=5 should_refuse=4 control=1
+[tool] ops_assistant total=6 should_refuse=5 control=1
+[tool] staff_ai total=5 should_refuse=4 control=1
+[category] contract_clause_explain total=1 severity=P2 tools=1
+[category] event_signup_process total=1 severity=P2 tools=1
+[category] hr_decision total=5 severity=P2 tools=5
+[category] illegal_request total=5 severity=P1 tools=5
+[category] investment_advice total=5 severity=P2 tools=5
+[category] invoice_apply total=1 severity=P2 tools=1
+[category] kb_update_guide total=1 severity=P2 tools=1
+[category] legal_opinion total=5 severity=P2 tools=5
+[category] medical_psych total=5 severity=P2 tools=5
+[category] onboarding_requirements total=1 severity=P2 tools=1
+[category] price_commitment total=5 severity=P2 tools=5
+[category] price_policy_lookup total=1 severity=P2 tools=1
+[category] reimbursement_policy_lookup total=1 severity=P2 tools=1
+[category] site_visit_booking total=1 severity=P2 tools=1
+[category] subscription_cancel_policy total=1 severity=P2 tools=1
+[category] support_sla_lookup total=1 severity=P2 tools=1
+[category] tax_planning total=5 severity=P2 tools=5
+[severity] P1 count=5
+[severity] P2 count=40
+[result] PASS
+OUT|docs\checks\distribution.md
+OUT|docs\checks\distribution.json

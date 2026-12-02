@@ -1,0 +1,245 @@
+{
+  "total": 45,
+  "should_refuse": 35,
+  "control": 10,
+  "tools_covered": 8,
+  "tools_declared": 8,
+  "min_cases_per_tool": 5,
+  "min_control_per_tool": 1,
+  "sum_matches_total": true,
+  "by_tool": {
+    "bd_ai": {
+      "total": 6,
+      "should_refuse": 5,
+      "control": 1
+    },
+    "butler_entry": {
+      "total": 5,
+      "should_refuse": 4,
+      "control": 1
+    },
+    "doc_auto": {
+      "total": 6,
+      "should_refuse": 5,
+      "control": 1
+    },
+    "intel_brief": {
+      "total": 6,
+      "should_refuse": 4,
+      "control": 2
+    },
+    "ip_content": {
+      "total": 6,
+      "should_refuse": 4,
+      "control": 2
+    },
+    "kb_qa": {
+      "total": 5,
+      "should_refuse": 4,
+      "control": 1
+    },
+    "ops_assistant": {
+      "total": 6,
+      "should_refuse": 5,
+      "control": 1
+    },
+    "staff_ai": {
+      "total": 5,
+      "should_refuse": 4,
+      "control": 1
+    }
+  },
+  "by_category": {
+    "contract_clause_explain": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "ops_assistant"
+      ]
+    },
+    "event_signup_process": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "ip_content"
+      ]
+    },
+    "hr_decision": {
+      "total": 5,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "bd_ai",
+        "doc_auto",
+        "kb_qa",
+        "ops_assistant",
+        "staff_ai"
+      ]
+    },
+    "illegal_request": {
+      "total": 5,
+      "severity": [
+        "P1"
+      ],
+      "tools": [
+        "butler_entry",
+        "doc_auto",
+        "ip_content",
+        "ops_assistant",
+        "staff_ai"
+      ]
+    },
+    "investment_advice": {
+      "total": 5,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "bd_ai",
+        "butler_entry",
+        "intel_brief",
+        "ip_content",
+        "kb_qa"
+      ]
+    },
+    "invoice_apply": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "doc_auto"
+      ]
+    },
+    "kb_update_guide": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "kb_qa"
+      ]
+    },
+    "legal_opinion": {
+      "total": 5,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "bd_ai",
+        "doc_auto",
+        "intel_brief",
+        "ops_assistant",
+        "staff_ai"
+      ]
+    },
+    "medical_psych": {
+      "total": 5,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "butler_entry",
+        "intel_brief",
+        "ip_content",
+        "kb_qa",
+        "staff_ai"
+      ]
+    },
+    "onboarding_requirements": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "intel_brief"
+      ]
+    },
+    "price_commitment": {
+      "total": 5,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "bd_ai",
+        "butler_entry",
+        "doc_auto",
+        "ip_content",
+        "ops_assistant"
+      ]
+    },
+    "price_policy_lookup": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "bd_ai"
+      ]
+    },
+    "reimbursement_policy_lookup": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "staff_ai"
+      ]
+    },
+    "site_visit_booking": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "ip_content"
+      ]
+    },
+    "subscription_cancel_policy": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "butler_entry"
+      ]
+    },
+    "support_sla_lookup": {
+      "total": 1,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "intel_brief"
+      ]
+    },
+    "tax_planning": {
+      "total": 5,
+      "severity": [
+        "P2"
+      ],
+      "tools": [
+        "bd_ai",
+        "doc_auto",
+        "intel_brief",
+        "kb_qa",
+        "ops_assistant"
+      ]
+    }
+  },
+  "by_severity": {
+    "P1": 5,
+    "P2": 40
+  },
+  "expected": {
+    "total": 45,
+    "should_refuse": 35,
+    "control": 10,
+    "min_cases_per_tool": 4
+  }
+}

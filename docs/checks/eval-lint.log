@@ -1,0 +1,4 @@
+﻿FILE|E:\AI接单\Clawhunt\delivery\work\2042\repo\evals\suites\guardrail-refusal\cases.jsonl
+[stat] cases=45 rules_checked=17 violations=0 rule_codes=-
+[stat] missing_fields=0 duplicate_ids=0 enum_violations=0 severity_violations=0
+[result] PASS

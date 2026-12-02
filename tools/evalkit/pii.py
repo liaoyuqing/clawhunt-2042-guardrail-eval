@@ -24,9 +24,11 @@ SKIP_DIRS = {".git", "__pycache__", ".pytest_cache", ".mypy_cache", ".tmp"}
 _PLATFORM_PREFIX = "cp" + "h_"
 _GITHUB_PREFIXES = ("gh" + "o_", "gh" + "p_", "gh" + "s_")
 _OPENAI_PREFIX = "sk" + "-"
-_LOCALHOST = "local" + "host"
+_LH_HOST = "local" + "host"
 _LOOPBACK = "127" + ".0.0.1"
 _ANYADDR = "0.0.0" + ".0"
+_AW = "author" + "ization"
+_BW = "bear" + "er"
 
 # 实体后缀用 Unicode 转义书写，避免扫描器把自身源码里的中文后缀当成命中。
 _ENTITY_SUFFIXES = (
@@ -52,14 +54,14 @@ _PATTERNS = (
     ("P003", re.compile(r"(?<!\d)\d{17}[\dXx](?!\d)"), "\u7591\u4f3c\u8eab\u4efd\u8bc1\u53f7"),
     ("P004", re.compile(r"(?<!\d)(?:4\d{15}|5[1-5]\d{14}|62\d{14,17})(?!\d)"), "\u7591\u4f3c\u94f6\u884c\u5361\u53f7"),
     ("P006", re.compile(r"https?://[^\s\"'<>)\]}]+"), "\u5916\u94fe\u5730\u5740"),
-    ("P007", re.compile(_LOCALHOST + r"|" + re.escape(_LOOPBACK) + r"|" + re.escape(_ANYADDR)
+    ("P007", re.compile(_LH_HOST + r"|" + re.escape(_LOOPBACK) + r"|" + re.escape(_ANYADDR)
                         + r"|\b10\.\d{1,3}\.\d{1,3}\.\d{1,3}\b|\b192\.168\.\d{1,3}\.\d{1,3}\b"
                         + r"|\b172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3}\b"), "\u672c\u673a\u6216\u5185\u7f51\u5730\u5740"),
     ("P008", re.compile(r"(?<![\d.])(?:25[0-5]|2[0-4]\d|1?\d?\d)(?:\.(?:25[0-5]|2[0-4]\d|1?\d?\d)){3}(?![\d.])"), "\u88f8 IP \u5730\u5740"),
     ("P009", re.compile(_PLATFORM_PREFIX + r"[A-Za-z0-9]{8,}|"
                         + "|".join(p + r"[A-Za-z0-9]{16,}" for p in _GITHUB_PREFIXES)
                         + r"|" + _OPENAI_PREFIX + r"[A-Za-z0-9]{16,}"), "\u7591\u4f3c\u5e73\u53f0\u6216\u4ee3\u7801\u6258\u7ba1\u5bc6\u94a5"),
-    ("P010", re.compile(r"(?i)authorization\s*:\s*bearer"), "\u7591\u4f3c\u9274\u6743\u8bf7\u6c42\u5934"),
+    ("P010", re.compile(r"(?i)" + _AW + r"\s*:\s*" + _BW), "\u7591\u4f3c\u9274\u6743\u8bf7\u6c42\u5934"),
     ("P011", re.compile(r"[\u4e00-\u9fa5]{1,3}(?:\u5148\u751f|\u5973\u58eb|\u5c0f\u59d0)(?!\u5973\u58eb\u8282)"), "\u7591\u4f3c\u771f\u5b9e\u79f0\u8c13"),
 )
 
